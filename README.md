@@ -40,3 +40,15 @@ TIKTAK - Attendance to Timesheet | PowerShell Tool by AlonDet
 
 TIKTAK v.6
 הכי חדיש לתאריך 04.10.26 
+
+
+
+
+
+
+Set WshShell = CreateObject("WScript.Shell")
+
+If WshShell.AppActivate("לוח תורנויות") Then
+    WScript.Sleep 300
+    WshShell.SendKeys "{F5}"
+End If
